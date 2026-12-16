@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>allinone - Free PDF Tools</title>
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="allinone home"><img src="icon.svg" alt="" class="brand-icon"><strong>allinone</strong></a>
+    <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav id="main-nav" aria-label="Main navigation">
+      <a href="https://pdf.pi7.org/pdf-resize-in-kb">Compress PDF</a><a href="https://pdf.pi7.org/merge-pdf">Merge PDF</a><a href="https://image.pi7.org/image-to-pdf">Image to PDF</a><a href="https://pdf.pi7.org/pdf-editor">PDF Editor</a>
+      <div class="menu"><button type="button" aria-expanded="false">Edit⌄</button><div class="dropdown"><a href="https://pdf.pi7.org/increase-pdf-size">Increase PDF Size</a><a href="https://pdf.pi7.org/sign-pdf">Sign PDF</a><a href="https://pdf.pi7.org/add-image-to-pdf">Add Image to PDF</a><a href="https://pdf.pi7.org/ocr-pdf">OCR PDF</a><a href="https://pdf.pi7.org/watermark-pdf">Watermark PDF</a></div></div>
+      <div class="menu"><button type="button" aria-expanded="false">Convert⌄</button><div class="dropdown"><a href="https://pdf.pi7.org/pdf-to-jpg">PDF to Images</a><a href="https://pdf.pi7.org/pdf-to-word">PDF to Word</a><a href="https://pdf.pi7.org/word-to-pdf">Word to PDF</a><a href="https://pdf.pi7.org/excel-to-pdf">Excel to PDF</a></div></div>
+      <div class="menu"><button type="button" aria-expanded="false">Organize⌄</button><div class="dropdown"><a href="https://pdf.pi7.org/split-pdf">Split PDF</a><a href="https://pdf.pi7.org/remove-pdf-page">Remove PDF Pages</a><a href="https://pdf.pi7.org/rotate-pdf">Rotate PDF</a><a href="https://pdf.pi7.org/rearrange-pdf-pages">Rearrange PDF Pages</a></div></div>
+      <div class="menu"><button type="button" aria-expanded="false">Image Tools⌄</button><div class="dropdown"><a href="https://image.pi7.org/resize-image-pixel">Resize Image Pixel</a><a href="https://image.pi7.org/compress-image-to-50kb">Compress Image to 50KB</a><a href="https://image.pi7.org/">See all image tools</a></div></div>
+      <button class="nav-search" type="button" aria-label="Search tools">⌕</button>
+    </nav>
+  </header>
+  <div class="layout" id="top">
+    <main class="content">
+      <h1>Free PDF Tools - Compress, Convert and Edit PDFs</h1>
+      <label class="search-wrap"><span>⌕</span><input id="tool-search" type="search" placeholder="Search Tool" autocomplete="off" aria-label="Search Tool"></label>
+      <p id="search-status" class="search-status" role="status" hidden></p>
+      <section class="most-used" id="most-used"><h2>Most Used Tools</h2><div class="quick-grid" id="quick-grid"></div></section>
+      <div id="sections"></div>
+      <p class="empty" id="empty" hidden>No tools found. Try a different search.</p>
+    </main>
+    <aside class="sidebar">
+      <div class="promo"><div><b>All your PDF tools in one place</b><small>Find the tool you need in seconds.</small></div></div>
+      <label class="side-search"><span>⌕</span><input id="side-search" type="search" placeholder="Search 200+ image and PDF tools" aria-label="Search 200+ image and PDF tools"></label>
+      <div class="side-links"><a href="https://pdf.pi7.org/increase-pdf-size">Increase PDF Size</a><a href="https://pdf.pi7.org/merge-pdf">Merge PDF</a><a href="https://pdf.pi7.org/crop-pdf">Crop PDF</a><a href="https://pdf.pi7.org/pdf-to-jpg">PDF To Images</a><a href="https://pdf.pi7.org/remove-pdf-page">Delete PDF Page</a><a href="https://pdf.pi7.org/sign-pdf">Add Sign To PDF</a></div>
+      <div class="sidebar-note">Explore tools for everyday PDF tasks.</div>
+    </aside>
+  </div>
+  <footer><div class="footer-brand"><img src="icon.svg" alt="" class="footer-icon"> allinone</div><p>Free PDF tools to compress, convert and edit PDFs.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
+
